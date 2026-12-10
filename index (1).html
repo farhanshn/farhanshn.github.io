@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farhan Shayan | Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#000;--card:#0b1d35;--line:#17466c;--text:#e6f4ff;--muted:#8baac8;--cyan:#42d9ff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.7 "Courier New",monospace}
+nav,main,footer{max-width:960px;margin:auto;padding:20px}
+nav{display:flex;flex-wrap:wrap;gap:20px}
+nav a:first-child{margin-right:auto;font-weight:bold}
+a{color:var(--cyan);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+header{padding:56px 0}
+.photo{display:block;border-radius:50%;border:3px solid var(--cyan);box-shadow:0 0 24px #42d9ff66;margin-bottom:24px}
+h1{font-size:clamp(2.2rem,8vw,4rem);line-height:1.1}
+h1::after{content:"_";color:var(--cyan);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){h1::after{animation:none}html{scroll-behavior:auto}}
+h2{color:var(--cyan);margin:0 0 20px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+p,.muted{color:var(--muted)}
+h3{font-size:1.05rem;margin-bottom:6px}
+footer{color:var(--muted)}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#top">farhanshn@ml-lab:~</a>
+  <a href="#resume">Resume</a><a href="#projects">Projects</a><a href="#articles">Articles</a><a href="#contact">Contact</a>
+</nav>
+<main id="top">
+  <header>
+    <img class="photo" src="photo.jpg" width="220" height="220" alt="Farhan Shayan">
+    <h1>Farhan Shayan</h1>
+    <p>Computer Engineering student exploring Machine Learning, Deep Learning and Computer Vision.</p>
+  </header>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <div class="grid">
+      <div class="card"><h3>Education</h3><p>Computer Engineering student<br>Islamic Azad University</p></div>
+      <div class="card"><h3>Languages and data</h3><p>Python, Jupyter Notebook, NumPy, Pandas</p></div>
+      <div class="card"><h3>Machine learning</h3><p>Scikit-learn, XGBoost, TensorFlow, CNNs</p></div>
+      <div class="card"><h3>Tools</h3><p>Git, GitHub, Hugging Face</p></div>
+    </div>
+    <!-- To offer a PDF: upload resume.pdf next to this file, then uncomment the next line -->
+    <!-- <p><a href="resume.pdf" download>Download resume (PDF)</a></p> -->
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <!-- Copy one card to add a project -->
+      <article class="card"><h3>Breast Cancer Classification</h3><p>Classifies breast tumors as malignant or benign using the Wisconsin Diagnostic dataset (569 samples). Accuracy 97%, F1 96%, precision 100%, recall 93%.</p><p>Python, XGBoost</p><a href="https://github.com/farhanshn/02_breast_cancer_wisconsin">View on GitHub</a></article>
+      <article class="card"><h3>MNIST Digit Classification</h3><p>A multilayer perceptron (MLP) for recognizing handwritten digits from the MNIST dataset.</p><a href="https://github.com/farhanshn/MLP_MNIST">View on GitHub</a></article>
+      <article class="card"><h3>Spam Detection</h3><p>An end-to-end machine learning project for email spam detection using the Spambase dataset, including data exploration, preprocessing, model training, and evaluation with Logistic Regression and Random Forest.</p><p>Python, Pandas, Scikit-learn</p><a href="https://github.com/farhanshn/spam" target="_blank" rel="noopener noreferrer">View on GitHub</a></article>
+    </div>
+  </section>
+
+  <section id="articles">
+    <h2>Articles</h2>
+    <article class="card"><h3>My article on Virgool</h3><p>Published on Virgool.</p><a href="https://vrgl.ir/iPyHR">Read the article</a></article>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="https://github.com/farhanshn">github.com/farhanshn</a></p>
+    <p><a href="https://t.me/Farhanshn">Telegram: @Farhanshn</a></p>
+    <p><a href="mailto:farhanshnn@gmail.com">Email: farhanshnn@gmail.com</a></p>
+  </section>
+</main>
+<footer>© 2026 Farhan Shayan</footer>
+</body>
+</html>
